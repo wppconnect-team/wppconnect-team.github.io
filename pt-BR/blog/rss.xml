@@ -4,10 +4,65 @@
         <title>WPPConnect Blog</title>
         <link>https://wppconnect.io/pt-BR/blog/</link>
         <description>WPPConnect Blog</description>
-        <lastBuildDate>Mon, 30 Nov 2026 01:49:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 15:05:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
+        <item>
+            <title><![CDATA[WPP Server patch release: v2.10.103]]></title>
+            <link>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.103/</link>
+            <guid>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.103/</guid>
+            <pubDate>Mon, 30 Nov 2026 15:05:36 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.10.103 for WPP Server.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.103 for WPP Server.</p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.103" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+        </item>
+        <item>
+            <title><![CDATA[WPP Server patch release: v2.10.102]]></title>
+            <link>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.102/</link>
+            <guid>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.102/</guid>
+            <pubDate>Mon, 30 Nov 2026 14:57:27 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.10.102 for WPP Server.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.102 for WPP Server.</p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.102" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+        </item>
+        <item>
+            <title><![CDATA[Server CLI patch release: v1.3.85]]></title>
+            <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.85/</link>
+            <guid>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.85/</guid>
+            <pubDate>Mon, 30 Nov 2026 06:58:19 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v1.3.85 for Server CLI.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v1.3.85 for Server CLI.</p>
+<p>Docker image tags:</p>
+<ul>
+<li class=""><code>wppconnect/server-cli:1.3.85</code></li>
+<li class=""><code>wppconnect/server-cli:1.3</code></li>
+<li class=""><code>wppconnect/server-cli:1</code></li>
+<li class=""><code>wppconnect/server-cli:v1.3.85</code></li>
+<li class=""><code>wppconnect/server-cli:latest</code></li>
+<li class=""><code>wppconnect/server-cli:sha-dd128a1</code></li>
+<li class=""><code>wppconnect/server-cli:latest</code></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-changed">What's Changed<a href="https://wppconnect.io/pt-BR/blog/server-cli/v1.3.85/#whats-changed" class="hash-link" aria-label="Link direto para What's Changed" title="Link direto para What's Changed" translate="no">​</a></h2>
+<ul>
+<li class="">build(deps-dev): update dependency @aws-sdk/client-s3 to ^3.1180.0 by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/928" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/928</a></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/wppconnect-team/server-cli/compare/v1.3.84...v1.3.85" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/compare/v1.3.84...v1.3.85</a></p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/server-cli/releases/tag/v1.3.85" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+            <category>cli</category>
+        </item>
         <item>
             <title><![CDATA[Server CLI patch release: v1.3.84]]></title>
             <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.84/</link>
@@ -361,94 +416,6 @@
             <category>javascript</category>
             <category>nodejs</category>
             <category>server</category>
-        </item>
-        <item>
-            <title><![CDATA[Server CLI patch release: v1.3.78]]></title>
-            <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.78/</link>
-            <guid>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.78/</guid>
-            <pubDate>Tue, 24 Nov 2026 02:49:00 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v1.3.78 for Server CLI.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v1.3.78 for Server CLI.</p>
-<p>Docker image tags:</p>
-<ul>
-<li class=""><code>wppconnect/server-cli:1.3.78</code></li>
-<li class=""><code>wppconnect/server-cli:1.3</code></li>
-<li class=""><code>wppconnect/server-cli:1</code></li>
-<li class=""><code>wppconnect/server-cli:v1.3.78</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-<li class=""><code>wppconnect/server-cli:sha-da3aff3</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-changed">What's Changed<a href="https://wppconnect.io/pt-BR/blog/server-cli/v1.3.78/#whats-changed" class="hash-link" aria-label="Link direto para What's Changed" title="Link direto para What's Changed" translate="no">​</a></h2>
-<ul>
-<li class="">build(deps-dev): update dependency @aws-sdk/client-s3 to ^3.1175.0 by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/916" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/916</a></li>
-<li class="">build(deps): update dependency browserslist to v4.29.6 by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/917" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/917</a></li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/wppconnect-team/server-cli/compare/v1.3.77...v1.3.78" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/compare/v1.3.77...v1.3.78</a></p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/server-cli/releases/tag/v1.3.78" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-            <category>cli</category>
-        </item>
-        <item>
-            <title><![CDATA[Server CLI patch release: v1.3.77]]></title>
-            <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.77/</link>
-            <guid>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.77/</guid>
-            <pubDate>Sun, 22 Nov 2026 12:35:50 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v1.3.77 for Server CLI.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v1.3.77 for Server CLI.</p>
-<p>Docker image tags:</p>
-<ul>
-<li class=""><code>wppconnect/server-cli:1.3.77</code></li>
-<li class=""><code>wppconnect/server-cli:1.3</code></li>
-<li class=""><code>wppconnect/server-cli:1</code></li>
-<li class=""><code>wppconnect/server-cli:v1.3.77</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-<li class=""><code>wppconnect/server-cli:sha-2dfafce</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-changed">What's Changed<a href="https://wppconnect.io/pt-BR/blog/server-cli/v1.3.77/#whats-changed" class="hash-link" aria-label="Link direto para What's Changed" title="Link direto para What's Changed" translate="no">​</a></h2>
-<ul>
-<li class="">build(deps): update dependency baseline-browser-mapping to v2.11.39 by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/915" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/915</a></li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/wppconnect-team/server-cli/compare/v1.3.76...v1.3.77" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/compare/v1.3.76...v1.3.77</a></p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/server-cli/releases/tag/v1.3.77" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-            <category>cli</category>
-        </item>
-        <item>
-            <title><![CDATA[Server CLI patch release: v1.3.76]]></title>
-            <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.76/</link>
-            <guid>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.76/</guid>
-            <pubDate>Sun, 22 Nov 2026 10:27:08 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v1.3.76 for Server CLI.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v1.3.76 for Server CLI.</p>
-<p>Docker image tags:</p>
-<ul>
-<li class=""><code>wppconnect/server-cli:1.3.76</code></li>
-<li class=""><code>wppconnect/server-cli:1.3</code></li>
-<li class=""><code>wppconnect/server-cli:1</code></li>
-<li class=""><code>wppconnect/server-cli:v1.3.76</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-<li class=""><code>wppconnect/server-cli:sha-fc1e521</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-changed">What's Changed<a href="https://wppconnect.io/pt-BR/blog/server-cli/v1.3.76/#whats-changed" class="hash-link" aria-label="Link direto para What's Changed" title="Link direto para What's Changed" translate="no">​</a></h2>
-<ul>
-<li class="">build(deps-dev): update babel monorepo to ^8.1.3 by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/914" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/914</a></li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/wppconnect-team/server-cli/compare/v1.3.75...v1.3.76" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/compare/v1.3.75...v1.3.76</a></p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/server-cli/releases/tag/v1.3.76" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-            <category>cli</category>
         </item>
     </channel>
 </rss>
