@@ -4,10 +4,84 @@
         <title>WPPConnect Blog</title>
         <link>https://wppconnect.io/blog/</link>
         <description>WPPConnect Blog</description>
-        <lastBuildDate>Mon, 30 Nov 2026 15:05:36 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 23:42:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[WPP Server patch release: v2.10.104]]></title>
+            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.104/</link>
+            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.104/</guid>
+            <pubDate>Tue, 01 Dec 2026 23:42:46 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.10.104 for WPP Server.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.104 for WPP Server.</p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.104" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+        </item>
+        <item>
+            <title><![CDATA[WPPConnect patch release: v2.4.8]]></title>
+            <link>https://wppconnect.io/blog/wppconnect/v2.4.8/</link>
+            <guid>https://wppconnect.io/blog/wppconnect/v2.4.8/</guid>
+            <pubDate>Tue, 01 Dec 2026 21:44:46 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.4.8 for WPPConnect with Bug Fixes, Build System and Chores.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.4.8 for WPPConnect with Bug Fixes, Build System and Chores.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="248-2026-12-01"><small>2.4.8 (2026-12-01)</small><a href="https://wppconnect.io/blog/wppconnect/v2.4.8/#248-2026-12-01" class="hash-link" aria-label="Direct link to 248-2026-12-01" title="Direct link to 248-2026-12-01" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bug-fixes">Bug Fixes<a href="https://wppconnect.io/blog/wppconnect/v2.4.8/#bug-fixes" class="hash-link" aria-label="Direct link to Bug Fixes" title="Direct link to Bug Fixes" translate="no">​</a></h3>
+<ul>
+<li class="">detect registered chat when the ready event is missed (<a href="https://github.com/wppconnect-team/wppconnect/commit/b07d5d3" target="_blank" rel="noopener noreferrer" class="">b07d5d3</a>)</li>
+<li class=""><strong>helpers:</strong> preserve base64 MIME parsing with a bounded scan (<a href="https://github.com/wppconnect-team/wppconnect/commit/1c0fc8d" target="_blank" rel="noopener noreferrer" class="">1c0fc8d</a>)</li>
+<li class=""><strong>wapi:</strong> drop live collections in _serializeRawObj (#2989) (<a href="https://github.com/wppconnect-team/wppconnect/commit/b9445c5" target="_blank" rel="noopener noreferrer" class="">b9445c5</a>), closes <a href="https://github.com/wppconnect-team/wppconnect/issues/2989" target="_blank" rel="noopener noreferrer" class="">#2989</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="build-system">Build System<a href="https://wppconnect.io/blog/wppconnect/v2.4.8/#build-system" class="hash-link" aria-label="Direct link to Build System" title="Direct link to Build System" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>deps-dev:</strong> update dependency @babel/core to ^7.29.16 (<a href="https://github.com/wppconnect-team/wppconnect/commit/d08dbdf" target="_blank" rel="noopener noreferrer" class="">d08dbdf</a>)</li>
+<li class=""><strong>deps-dev:</strong> update dependency eslint to v10.16.0 (#2990) (<a href="https://github.com/wppconnect-team/wppconnect/commit/6a6b63d" target="_blank" rel="noopener noreferrer" class="">6a6b63d</a>), closes <a href="https://github.com/wppconnect-team/wppconnect/issues/2990" target="_blank" rel="noopener noreferrer" class="">#2990</a></li>
+<li class=""><strong>deps:</strong> update dependency ws to v8.23.0 [security] (#2999) (<a href="https://github.com/wppconnect-team/wppconnect/commit/2eff0c2" target="_blank" rel="noopener noreferrer" class="">2eff0c2</a>), closes <a href="https://github.com/wppconnect-team/wppconnect/issues/2999" target="_blank" rel="noopener noreferrer" class="">#2999</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="chores">Chores<a href="https://wppconnect.io/blog/wppconnect/v2.4.8/#chores" class="hash-link" aria-label="Direct link to Chores" title="Direct link to Chores" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>deps:</strong> update @wppconnect/wa-js to 4.8.6 (#2995) (<a href="https://github.com/wppconnect-team/wppconnect/commit/96d88b3" target="_blank" rel="noopener noreferrer" class="">96d88b3</a>), closes <a href="https://github.com/wppconnect-team/wppconnect/issues/2995" target="_blank" rel="noopener noreferrer" class="">#2995</a></li>
+</ul>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect/releases/tag/v2.4.8" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>lib</category>
+        </item>
+        <item>
+            <title><![CDATA[WA-JS patch release: v4.8.6]]></title>
+            <link>https://wppconnect.io/blog/wa-js/v4.8.6/</link>
+            <guid>https://wppconnect.io/blog/wa-js/v4.8.6/</guid>
+            <pubDate>Tue, 01 Dec 2026 21:06:21 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v4.8.6 for WA-JS with Bug Fixes, Build System and Continuous Integration.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v4.8.6 for WA-JS with Bug Fixes, Build System and Continuous Integration.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="486-2026-12-01"><small>4.8.6 (2026-12-01)</small><a href="https://wppconnect.io/blog/wa-js/v4.8.6/#486-2026-12-01" class="hash-link" aria-label="Direct link to 486-2026-12-01" title="Direct link to 486-2026-12-01" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bug-fixes">Bug Fixes<a href="https://wppconnect.io/blog/wa-js/v4.8.6/#bug-fixes" class="hash-link" aria-label="Direct link to Bug Fixes" title="Direct link to Bug Fixes" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>chat:</strong> pass options object to sendPinInChatMsg on supported versions (<a href="https://github.com/wppconnect-team/wa-js/commit/0a3e474" target="_blank" rel="noopener noreferrer" class="">0a3e474</a>)</li>
+<li class=""><strong>conn:</strong> complete login when main_loaded is missing (#3819) (<a href="https://github.com/wppconnect-team/wa-js/commit/0b907df" target="_blank" rel="noopener noreferrer" class="">0b907df</a>), closes <a href="https://github.com/wppconnect-team/wa-js/issues/3819" target="_blank" rel="noopener noreferrer" class="">#3819</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="build-system">Build System<a href="https://wppconnect.io/blog/wa-js/v4.8.6/#build-system" class="hash-link" aria-label="Direct link to Build System" title="Direct link to Build System" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>deps-dev:</strong> update commitlint monorepo to ^21.3.0 (<a href="https://github.com/wppconnect-team/wa-js/commit/f1d90ad" target="_blank" rel="noopener noreferrer" class="">f1d90ad</a>)</li>
+<li class=""><strong>deps-dev:</strong> update dependency eslint to ^10.16.0 (#3820) (<a href="https://github.com/wppconnect-team/wa-js/commit/20cda94" target="_blank" rel="noopener noreferrer" class="">20cda94</a>), closes <a href="https://github.com/wppconnect-team/wa-js/issues/3820" target="_blank" rel="noopener noreferrer" class="">#3820</a></li>
+<li class=""><strong>deps-dev:</strong> update dependency eslint-config-prettier to ^10.1.9 (#3817) (<a href="https://github.com/wppconnect-team/wa-js/commit/a5b72b3" target="_blank" rel="noopener noreferrer" class="">a5b72b3</a>), closes <a href="https://github.com/wppconnect-team/wa-js/issues/3817" target="_blank" rel="noopener noreferrer" class="">#3817</a></li>
+<li class=""><strong>deps-dev:</strong> update dependency lint-staged to ^17.6.3 (#3821) (<a href="https://github.com/wppconnect-team/wa-js/commit/d1cf2f0" target="_blank" rel="noopener noreferrer" class="">d1cf2f0</a>), closes <a href="https://github.com/wppconnect-team/wa-js/issues/3821" target="_blank" rel="noopener noreferrer" class="">#3821</a></li>
+<li class=""><strong>deps:</strong> update Node.js to v26.14.0 (<a href="https://github.com/wppconnect-team/wa-js/commit/259d692" target="_blank" rel="noopener noreferrer" class="">259d692</a>)</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="continuous-integration">Continuous Integration<a href="https://wppconnect.io/blog/wa-js/v4.8.6/#continuous-integration" class="hash-link" aria-label="Direct link to Continuous Integration" title="Direct link to Continuous Integration" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>deps:</strong> update Node to 26.14.0 in GitHub Actions (<a href="https://github.com/wppconnect-team/wa-js/commit/8770f7e" target="_blank" rel="noopener noreferrer" class="">8770f7e</a>)</li>
+</ul>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wa-js/releases/tag/v4.8.6" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>wa-js</category>
+            <category>javascript</category>
+            <category>browser</category>
+        </item>
         <item>
             <title><![CDATA[WPP Server patch release: v2.10.103]]></title>
             <link>https://wppconnect.io/blog/wppconnect-server/v2.10.103/</link>
@@ -373,45 +447,6 @@
             <description><![CDATA[Today we are releasing a patch version v2.10.96 for WPP Server.]]></description>
             <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.96 for WPP Server.</p>
 <p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.96" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-        </item>
-        <item>
-            <title><![CDATA[WPP Server patch release: v2.10.95]]></title>
-            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.95/</link>
-            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.95/</guid>
-            <pubDate>Tue, 24 Nov 2026 16:30:23 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v2.10.95 for WPP Server.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.95 for WPP Server.</p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.95" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-        </item>
-        <item>
-            <title><![CDATA[WPP Server patch release: v2.10.94]]></title>
-            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.94/</link>
-            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.94/</guid>
-            <pubDate>Tue, 24 Nov 2026 16:16:31 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v2.10.94 for WPP Server.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.94 for WPP Server.</p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.94" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-        </item>
-        <item>
-            <title><![CDATA[WPP Server patch release: v2.10.93]]></title>
-            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.93/</link>
-            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.93/</guid>
-            <pubDate>Tue, 24 Nov 2026 16:15:29 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v2.10.93 for WPP Server.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.93 for WPP Server.</p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.93" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
             <category>wppconnect</category>
             <category>javascript</category>
             <category>nodejs</category>
