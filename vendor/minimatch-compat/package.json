@@ -1,6 +1,6 @@
 {
   "name": "minimatch",
-  "version": "11.0.3+wppconnect.2",
+  "version": "11.0.10+wppconnect.3",
   "private": true,
   "description": "Legacy CommonJS callable export backed by patched upstream minimatch",
   "main": "index.cjs",
@@ -11,6 +11,6 @@
   "files": ["index.cjs", "index.mjs", "README.md"],
   "license": "MIT",
   "dependencies": {
-    "minimatch-upstream": "npm:minimatch@11.0.3"
+    "minimatch-upstream": "npm:minimatch@11.0.10"
   }
 }

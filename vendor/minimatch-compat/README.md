@@ -5,11 +5,11 @@ CommonJS export shape of minimatch 3/5. Upstream minimatch 11 exports a namespac
 instead. This adapter exposes the upstream `minimatch` function with that
 namespace's helpers attached. It contains no copied matcher implementation.
 
-The implementation comes from the exact upstream `minimatch@11.0.3` dependency
+The implementation comes from the exact upstream `minimatch@11.0.10` dependency
 via the `minimatch-upstream` npm alias, and includes the fix for
 GHSA-g3hv-75wg-m249. Modern CommonJS consumers receive the same named helpers;
 ES modules re-export upstream directly. All minimatch dependency edges use this
-adapter. Version `11.0.3+wppconnect.2` identifies this private adapter, not an
+adapter. Version `11.0.10+wppconnect.3` identifies this private adapter, not an
 upstream release. It is never published to a registry.
 
 The tarball is committed so `npm ci` installs the same adapter in CI. Repack

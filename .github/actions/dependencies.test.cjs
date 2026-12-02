@@ -40,15 +40,22 @@ test('the packed minimatch adapter preserves CommonJS and ES module entry points
   }
 });
 
-test('PWA glob matcher bounds globparts amplification', () => {
+test('PWA glob matcher rejects expansion above the configured limit', () => {
   const workbox = workboxOwner();
   const glob = createRequire(workbox.resolve('glob'));
   const { Minimatch } = glob('minimatch');
-  const matcher = new Minimatch(Array(8).fill('**/../a/b').join('/'), {
-    optimizationLevel: 2,
-    braceExpandMax: 16,
-  });
-  assert.equal(matcher.set.length, 16);
+  assert.throws(
+    () =>
+      new Minimatch(Array(8).fill('**/../a/b').join('/'), {
+        optimizationLevel: 2,
+        braceExpandMax: 16,
+      }),
+    { name: 'RangeError' }
+  );
+  assert.equal(
+    new Minimatch('docs/**/*.html', { optimizationLevel: 2 }).match('docs/guide.html'),
+    true
+  );
 });
 
 test('Docusaurus static server applies glob-based headers', async (t) => {
