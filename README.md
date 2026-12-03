@@ -30,7 +30,7 @@ For readers looking for project guides and contributors editing the public websi
 
 ## Getting started
 
-Read the published [tutorial](https://wppconnect.io/docs/tutorial/intro). To edit locally, use **Node.js >=26.13.0** and npm with the committed `package-lock.json`:
+Read the published [tutorial](https://wppconnect.io/docs/tutorial/intro). To edit locally, use **Node.js >=26.14.0** and npm with the committed `package-lock.json`:
 
 ```sh
 git clone https://github.com/wppconnect-team/wppconnect-team.github.io.git
