@@ -30,7 +30,7 @@ Para leitores que procuram guias de projetos e contribuidores que editam o site 
 
 ## Primeiros passos
 
-Leia o [tutorial publicado](https://wppconnect.io/docs/tutorial/intro). Para editar localmente, use **Node.js >=26.13.0** e npm com o `package-lock.json` versionado:
+Leia o [tutorial publicado](https://wppconnect.io/docs/tutorial/intro). Para editar localmente, use **Node.js >=26.14.0** e npm com o `package-lock.json` versionado:
 
 ```sh
 git clone https://github.com/wppconnect-team/wppconnect-team.github.io.git
