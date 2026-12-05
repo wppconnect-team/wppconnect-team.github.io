@@ -4,10 +4,23 @@
         <title>WPPConnect Blog</title>
         <link>https://wppconnect.io/blog/</link>
         <description>WPPConnect Blog</description>
-        <lastBuildDate>Thu, 03 Dec 2026 19:48:07 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 17:43:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[WPP Server patch release: v2.10.106]]></title>
+            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.106/</link>
+            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.106/</guid>
+            <pubDate>Fri, 04 Dec 2026 17:43:36 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.10.106 for WPP Server.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.106 for WPP Server.</p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.106" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+        </item>
         <item>
             <title><![CDATA[Server CLI patch release: v1.3.86]]></title>
             <link>https://wppconnect.io/blog/server-cli/v1.3.86/</link>
@@ -465,19 +478,6 @@
             <category>wa-js</category>
             <category>javascript</category>
             <category>browser</category>
-        </item>
-        <item>
-            <title><![CDATA[WPP Server patch release: v2.10.98]]></title>
-            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.98/</link>
-            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.98/</guid>
-            <pubDate>Thu, 26 Nov 2026 04:24:49 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v2.10.98 for WPP Server.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.98 for WPP Server.</p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.98" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
         </item>
     </channel>
 </rss>
