@@ -82,7 +82,7 @@
     "glob": "15.0.0",
     "minimatch": "$minimatch",
     "stylus": "0.64.0",
-    "webpack": "5.112.2"
+    "webpack": "5.113.0"
   },
   "engines": {
     "node": ">=26.14.0"
