@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkwppconnect_team_github_io||=[]).push([[86458],{41001(e){e.exports=JSON.parse('{"metadata":{"permalink":"/blog/page/41","page":41,"postsPerPage":10,"totalPages":42,"totalCount":414,"previousPage":"/blog/page/40","nextPage":"/blog/page/42","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
