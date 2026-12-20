@@ -323,3 +323,42 @@ test('Tinypool ignores an inherited worker filename in run options', async (t) =
     else delete Object.prototype.filename;
   }
 });
+
+test('Redoc SSR can write a debug namespace to the Node environment', async (t) => {
+  const { execFileSync } = require('node:child_process');
+  const webpack = require('webpack');
+  const redoc = require('docusaurus-theme-redoc').default();
+  const hydration = require('../../plugins/redoc-hydration.cjs')();
+  const root = mkdtempSync(path.join(tmpdir(), 'redoc-ssr-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+
+  const bundler = { currentBundler: { instance: webpack } };
+  const redocConfig = redoc.configureWebpack({}, true, bundler);
+  const config = hydration.configureWebpack(redocConfig, true, bundler);
+  const entry = path.join(root, 'debug.cjs');
+  writeFileSync(entry, `
+    const debug = require(${JSON.stringify(require.resolve('debug'))});
+    debug.enable('redoc-ssr-test');
+    process.stdout.write(process.env.DEBUG || '');
+  `);
+  await new Promise((resolve, reject) => {
+    webpack({
+      entry,
+      mode: 'production',
+      target: 'node',
+      optimization: { minimize: false },
+      plugins: config.plugins ?? redocConfig.plugins,
+      output: { path: root, filename: 'server.cjs' },
+    }, (error, stats) => {
+      if (error || stats.hasErrors()) {
+        reject(error || new Error(stats.toString({ all: false, errors: true })));
+      } else {
+        resolve();
+      }
+    });
+  });
+  assert.equal(
+    execFileSync(process.execPath, [path.join(root, 'server.cjs')], { encoding: 'utf8' }),
+    'redoc-ssr-test',
+  );
+});
