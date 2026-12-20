@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkwppconnect_team_github_io)?globalThis.webpackChunkwppconnect_team_github_io:globalThis.webpackChunkwppconnect_team_github_io=[]).push([[81903],{1912(t){t.exports=JSON.parse('{"blogBasePath":"/pt-BR/blog","blogTitle":"Blog","authorsListPath":"/pt-BR/blog/authors"}')}}]);
