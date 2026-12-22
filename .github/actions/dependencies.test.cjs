@@ -162,6 +162,32 @@ test('local search Cheerio loads HTML through Undici 8', async (t) => {
   assert.equal($('h1').text(), 'Search integration');
 });
 
+test('Docusaurus blog and local search parse HTML with parse5 8', async () => {
+  const blogRequire = createRequire(require.resolve('@docusaurus/plugin-content-blog'));
+  const searchRequire = createRequire(require.resolve('@easyops-cn/docusaurus-search-local'));
+  const html = '<article><h1>Rock &amp; roll</h1></article>';
+
+  for (const ownerRequire of [blogRequire, searchRequire]) {
+    const cheerioRequire = createRequire(ownerRequire.resolve('cheerio'));
+    const parserDirectory = path.resolve(path.dirname(cheerioRequire.resolve('parse5')), '..');
+    assert.equal(require(path.join(parserDirectory, 'package.json')).version, '8.1.1');
+
+    const $ = ownerRequire('cheerio').load(html);
+    assert.equal($('article h1').text(), 'Rock & roll');
+  }
+
+  const cheerio = searchRequire('cheerio');
+  const $ = await new Promise((resolve, reject) => {
+    const stream = cheerio.stringStream({}, (error, document) => {
+      if (error) reject(error);
+      else resolve(document);
+    });
+    stream.write('<article><h1>Rock &amp; ');
+    stream.end('roll</h1></article>');
+  });
+  assert.equal($('article h1').text(), 'Rock & roll');
+});
+
 test('SockJS opens a session and echoes messages with UUID 14', async (t) => {
   const coreRequire = createRequire(require.resolve('@docusaurus/core/package.json'));
   const webpackRequire = createRequire(coreRequire.resolve('webpack-dev-server'));
