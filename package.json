@@ -83,7 +83,7 @@
     "minimatch": "$minimatch",
     "stylus": "0.64.0",
     "parse5": "8.1.1",
-    "webpack": "5.114.1",
+    "webpack": "5.114.2",
     "css-what": "8.1.0"
   },
   "engines": {
