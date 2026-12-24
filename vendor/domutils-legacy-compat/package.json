@@ -1,0 +1,13 @@
+{
+  "name": "@wppconnect/domutils-legacy-compat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Domutils 4 with DOM predicates for the site's legacy selectors",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js", "README.md"],
+  "dependencies": {
+    "domhandler": "6.0.1",
+    "domutils-engine": "npm:domutils@4.1.2"
+  }
+}
