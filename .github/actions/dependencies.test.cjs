@@ -188,6 +188,30 @@ test('Docusaurus blog and local search parse HTML with parse5 8', async () => {
   assert.equal($('article h1').text(), 'Rock & roll');
 });
 
+test('blog and search selectors use the patched Domutils engine with the legacy predicates', async () => {
+  const adapter = require('domutils');
+  const adapterRequire = createRequire(require.resolve('domutils'));
+  const engine = adapterRequire('domutils-engine');
+  const engineRoot = path.resolve(path.dirname(adapterRequire.resolve('domutils-engine')), '..');
+  assert.equal(require(path.join(engineRoot, 'package.json')).version, '4.1.2');
+  assert.equal(adapter.find, engine.find);
+  assert.equal(adapter.isTag, adapterRequire('domhandler').isTag);
+  assert.equal((await import('domutils')).find, engine.find);
+
+  for (const owner of ['@docusaurus/plugin-content-blog', '@easyops-cn/docusaurus-search-local']) {
+    const ownerRequire = createRequire(require.resolve(owner));
+    const $ = ownerRequire('cheerio').load('<article><h1>Guide</h1><p>Overview</p></article>');
+    assert.equal($('article').find('h1').text(), 'Guide');
+    assert.equal($('article').find('p').filter(':first-child').length, 0);
+  }
+});
+
+test('the HTML build plugin can render errors through its legacy DOM selectors', () => {
+  const buildPlugin = createRequire(require.resolve('html-webpack-plugin'));
+  const PrettyError = buildPlugin('pretty-error');
+  assert.match(new PrettyError().render(new Error('Unable to render the page')), /Unable to render the page/);
+});
+
 test('SockJS opens a session and echoes messages with UUID 14', async (t) => {
   const coreRequire = createRequire(require.resolve('@docusaurus/core/package.json'));
   const webpackRequire = createRequire(coreRequire.resolve('webpack-dev-server'));
