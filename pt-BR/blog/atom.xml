@@ -2,11 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://wppconnect.io/pt-BR/blog/</id>
     <title>WPPConnect Blog</title>
-    <updated>2026-12-25T05:49:22.000Z</updated>
+    <updated>2026-12-27T06:04:14.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://wppconnect.io/pt-BR/blog/"/>
     <subtitle>WPPConnect Blog</subtitle>
     <icon>https://wppconnect.io/pt-BR/brand/v2/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[WPP Server patch release: v2.10.118]]></title>
+        <id>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.118/</id>
+        <link href="https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.118/"/>
+        <updated>2026-12-27T06:04:14.000Z</updated>
+        <summary type="html"><![CDATA[Today we are releasing a patch version v2.10.118 for WPP Server.]]></summary>
+        <content type="html"><![CDATA[<p>Today we are releasing a patch version v2.10.118 for WPP Server.</p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.118" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content>
+        <author>
+            <name>WPPConnect Team</name>
+            <uri>https://github.com/wppconnect-team</uri>
+        </author>
+        <category label="wppconnect" term="wppconnect"/>
+        <category label="javascript" term="javascript"/>
+        <category label="nodejs" term="nodejs"/>
+        <category label="server" term="server"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[WPP Server patch release: v2.10.117]]></title>
         <id>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.117/</id>
@@ -504,29 +521,6 @@
         <summary type="html"><![CDATA[Today we are releasing a patch version v2.10.110 for WPP Server.]]></summary>
         <content type="html"><![CDATA[<p>Today we are releasing a patch version v2.10.110 for WPP Server.</p>
 <p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.110" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content>
-        <author>
-            <name>WPPConnect Team</name>
-            <uri>https://github.com/wppconnect-team</uri>
-        </author>
-        <category label="wppconnect" term="wppconnect"/>
-        <category label="javascript" term="javascript"/>
-        <category label="nodejs" term="nodejs"/>
-        <category label="server" term="server"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WPP Server patch release: v2.10.109]]></title>
-        <id>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.109/</id>
-        <link href="https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.109/"/>
-        <updated>2026-12-13T01:34:55.000Z</updated>
-        <summary type="html"><![CDATA[Today we are releasing a patch version v2.10.109 for WPP Server with Bug Fixes.]]></summary>
-        <content type="html"><![CDATA[<p>Today we are releasing a patch version v2.10.109 for WPP Server with Bug Fixes.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bug-fixes">Bug Fixes<a href="https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.109/#bug-fixes" class="hash-link" aria-label="Link direto para Bug Fixes" title="Link direto para Bug Fixes" translate="no">​</a></h3>
-<ul>
-<li class=""><strong>deps:</strong> update modern minimatch consumers to 11.0.12 (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/3c9a160b30f6806c94cd55576723f79da18f204f" target="_blank" rel="noopener noreferrer" class="">3c9a160</a>)</li>
-<li class=""><strong>deps:</strong> update server glob resolutions to 14.0.9 (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/e7dd382c1aea977ae684819a955d2dba7a4ebb4a" target="_blank" rel="noopener noreferrer" class="">e7dd382</a>)</li>
-<li class=""><strong>middleware:</strong> skip phone lookup for LID recipients (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/ab7bcb3cc9adc2c1411095007c4c7d4b9a1c7375" target="_blank" rel="noopener noreferrer" class="">ab7bcb3</a>)</li>
-</ul>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.109" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content>
         <author>
             <name>WPPConnect Team</name>
             <uri>https://github.com/wppconnect-team</uri>

@@ -4,10 +4,23 @@
         <title>WPPConnect Blog</title>
         <link>https://wppconnect.io/blog/</link>
         <description>WPPConnect Blog</description>
-        <lastBuildDate>Fri, 25 Dec 2026 05:49:22 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 06:04:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[WPP Server patch release: v2.10.118]]></title>
+            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.118/</link>
+            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.118/</guid>
+            <pubDate>Sun, 27 Dec 2026 06:04:14 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.10.118 for WPP Server.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.118 for WPP Server.</p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.118" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+        </item>
         <item>
             <title><![CDATA[WPP Server patch release: v2.10.117]]></title>
             <link>https://wppconnect.io/blog/wppconnect-server/v2.10.117/</link>
@@ -433,25 +446,6 @@
             <description><![CDATA[Today we are releasing a patch version v2.10.110 for WPP Server.]]></description>
             <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.110 for WPP Server.</p>
 <p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.110" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-        </item>
-        <item>
-            <title><![CDATA[WPP Server patch release: v2.10.109]]></title>
-            <link>https://wppconnect.io/blog/wppconnect-server/v2.10.109/</link>
-            <guid>https://wppconnect.io/blog/wppconnect-server/v2.10.109/</guid>
-            <pubDate>Sun, 13 Dec 2026 01:34:55 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v2.10.109 for WPP Server with Bug Fixes.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.109 for WPP Server with Bug Fixes.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bug-fixes">Bug Fixes<a href="https://wppconnect.io/blog/wppconnect-server/v2.10.109/#bug-fixes" class="hash-link" aria-label="Direct link to Bug Fixes" title="Direct link to Bug Fixes" translate="no">​</a></h3>
-<ul>
-<li class=""><strong>deps:</strong> update modern minimatch consumers to 11.0.12 (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/3c9a160b30f6806c94cd55576723f79da18f204f" target="_blank" rel="noopener noreferrer" class="">3c9a160</a>)</li>
-<li class=""><strong>deps:</strong> update server glob resolutions to 14.0.9 (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/e7dd382c1aea977ae684819a955d2dba7a4ebb4a" target="_blank" rel="noopener noreferrer" class="">e7dd382</a>)</li>
-<li class=""><strong>middleware:</strong> skip phone lookup for LID recipients (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/ab7bcb3cc9adc2c1411095007c4c7d4b9a1c7375" target="_blank" rel="noopener noreferrer" class="">ab7bcb3</a>)</li>
-</ul>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.109" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
             <category>wppconnect</category>
             <category>javascript</category>
             <category>nodejs</category>
