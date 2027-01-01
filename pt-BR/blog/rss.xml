@@ -4,10 +4,57 @@
         <title>WPPConnect Blog</title>
         <link>https://wppconnect.io/pt-BR/blog/</link>
         <description>WPPConnect Blog</description>
-        <lastBuildDate>Wed, 30 Dec 2026 08:37:34 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 00:42:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
+        <item>
+            <title><![CDATA[WPP Server patch release: v2.10.122]]></title>
+            <link>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.122/</link>
+            <guid>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.122/</guid>
+            <pubDate>Fri, 01 Jan 2027 00:42:30 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v2.10.122 for WPP Server with Bug Fixes.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.122 for WPP Server with Bug Fixes.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="bug-fixes">Bug Fixes<a href="https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.122/#bug-fixes" class="hash-link" aria-label="Link direto para Bug Fixes" title="Link direto para Bug Fixes" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>chatwoot:</strong> respect the sendQrCode and sendStatus options (<a href="https://github.com/wppconnect-team/wppconnect-server/issues/2813" target="_blank" rel="noopener noreferrer" class="">#2813</a>) (<a href="https://github.com/wppconnect-team/wppconnect-server/commit/2a08a71aaa2847f21a380c9858e53c0946e00c6e" target="_blank" rel="noopener noreferrer" class="">2a08a71</a>)</li>
+</ul>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.122" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+        </item>
+        <item>
+            <title><![CDATA[Server CLI patch release: v1.3.109]]></title>
+            <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.109/</link>
+            <guid>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.109/</guid>
+            <pubDate>Thu, 31 Dec 2026 18:18:03 GMT</pubDate>
+            <description><![CDATA[Today we are releasing a patch version v1.3.109 for Server CLI.]]></description>
+            <content:encoded><![CDATA[<p>Today we are releasing a patch version v1.3.109 for Server CLI.</p>
+<p>Docker image tags:</p>
+<ul>
+<li class=""><code>wppconnect/server-cli:1.3.109</code></li>
+<li class=""><code>wppconnect/server-cli:1.3</code></li>
+<li class=""><code>wppconnect/server-cli:1</code></li>
+<li class=""><code>wppconnect/server-cli:v1.3.109</code></li>
+<li class=""><code>wppconnect/server-cli:latest</code></li>
+<li class=""><code>wppconnect/server-cli:sha-485bf4c</code></li>
+<li class=""><code>wppconnect/server-cli:latest</code></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-changed">What's Changed<a href="https://wppconnect.io/pt-BR/blog/server-cli/v1.3.109/#whats-changed" class="hash-link" aria-label="Link direto para What's Changed" title="Link direto para What's Changed" translate="no">​</a></h2>
+<ul>
+<li class="">build(deps): align CLI glob consumers on minimatch 11.0.31 by @joaosouz4dev in <a href="https://github.com/wppconnect-team/server-cli/pull/972" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/972</a></li>
+<li class="">build(deps-dev): update dependency nodemon to ^3.1.15 by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/973" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/973</a></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/wppconnect-team/server-cli/compare/v1.3.108...v1.3.109" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/compare/v1.3.108...v1.3.109</a></p>
+<p>For more information, see the <a href="https://github.com/wppconnect-team/server-cli/releases/tag/v1.3.109" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
+            <category>wppconnect</category>
+            <category>javascript</category>
+            <category>nodejs</category>
+            <category>server</category>
+            <category>cli</category>
+        </item>
         <item>
             <title><![CDATA[WPP Server patch release: v2.10.121]]></title>
             <link>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.121/</link>
@@ -386,48 +433,6 @@
             <description><![CDATA[Today we are releasing a patch version v2.10.113 for WPP Server.]]></description>
             <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.113 for WPP Server.</p>
 <p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.113" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-        </item>
-        <item>
-            <title><![CDATA[Server CLI patch release: v1.3.99]]></title>
-            <link>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.99/</link>
-            <guid>https://wppconnect.io/pt-BR/blog/server-cli/v1.3.99/</guid>
-            <pubDate>Sun, 20 Dec 2026 05:08:58 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v1.3.99 for Server CLI.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v1.3.99 for Server CLI.</p>
-<p>Docker image tags:</p>
-<ul>
-<li class=""><code>wppconnect/server-cli:1.3.99</code></li>
-<li class=""><code>wppconnect/server-cli:1.3</code></li>
-<li class=""><code>wppconnect/server-cli:1</code></li>
-<li class=""><code>wppconnect/server-cli:v1.3.99</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-<li class=""><code>wppconnect/server-cli:sha-23a5132</code></li>
-<li class=""><code>wppconnect/server-cli:latest</code></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-changed">What's Changed<a href="https://wppconnect.io/pt-BR/blog/server-cli/v1.3.99/#whats-changed" class="hash-link" aria-label="Link direto para What's Changed" title="Link direto para What's Changed" translate="no">​</a></h2>
-<ul>
-<li class="">build(deps-dev): update babel monorepo by @renovate[bot] in <a href="https://github.com/wppconnect-team/server-cli/pull/956" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/pull/956</a></li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/wppconnect-team/server-cli/compare/v1.3.98...v1.3.99" target="_blank" rel="noopener noreferrer" class="">https://github.com/wppconnect-team/server-cli/compare/v1.3.98...v1.3.99</a></p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/server-cli/releases/tag/v1.3.99" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
-            <category>wppconnect</category>
-            <category>javascript</category>
-            <category>nodejs</category>
-            <category>server</category>
-            <category>cli</category>
-        </item>
-        <item>
-            <title><![CDATA[WPP Server patch release: v2.10.112]]></title>
-            <link>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.112/</link>
-            <guid>https://wppconnect.io/pt-BR/blog/wppconnect-server/v2.10.112/</guid>
-            <pubDate>Sat, 19 Dec 2026 04:29:30 GMT</pubDate>
-            <description><![CDATA[Today we are releasing a patch version v2.10.112 for WPP Server.]]></description>
-            <content:encoded><![CDATA[<p>Today we are releasing a patch version v2.10.112 for WPP Server.</p>
-<p>For more information, see the <a href="https://github.com/wppconnect-team/wppconnect-server/releases/tag/v2.10.112" target="_blank" rel="noopener noreferrer" class="">release page</a>.</p>]]></content:encoded>
             <category>wppconnect</category>
             <category>javascript</category>
             <category>nodejs</category>
